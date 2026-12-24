@@ -46,9 +46,9 @@ export const Route = createFileRoute("/downloads")({
         property: "og:description",
         content: "Company profile and product catalogues.",
       },
-      { property: "og:url", content: "/downloads" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/downloads" },
     ],
-    links: [{ rel: "canonical", href: "/downloads" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/downloads" }],
   }),
   component: DownloadsPage,
 });

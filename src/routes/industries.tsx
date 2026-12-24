@@ -19,9 +19,9 @@ export const Route = createFileRoute("/industries")({
         content:
           "Supplying commercial, industrial and facility management sectors across the UAE.",
       },
-      { property: "og:url", content: "/industries" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/industries" },
     ],
-    links: [{ rel: "canonical", href: "/industries" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/industries" }],
   }),
   component: IndustriesPage,
 });

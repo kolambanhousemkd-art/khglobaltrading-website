@@ -49,10 +49,10 @@ export const Route = createFileRoute("/")({
         content:
           "Fire fighting equipment, PPE, industrial & building materials, and general trading — one reliable UAE supplier.",
       },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/" },
     ],
     links: [
-      { rel: "canonical", href: "/" },
+      { rel: "canonical", href: "https://www.khglobaltrading.com/" },
       { rel: "preload", as: "image", href: heroImg },
     ],
   }),

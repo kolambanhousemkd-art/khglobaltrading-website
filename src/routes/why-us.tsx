@@ -41,9 +41,9 @@ export const Route = createFileRoute("/why-us")({
         content:
           "Quality, pricing, reliability and service — the reasons businesses trust us.",
       },
-      { property: "og:url", content: "/why-us" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/why-us" },
     ],
-    links: [{ rel: "canonical", href: "/why-us" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/why-us" }],
   }),
   component: WhyUsPage,
 });

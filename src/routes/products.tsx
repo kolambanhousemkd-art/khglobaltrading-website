@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/page-hero";
+import { PriceList } from "@/components/site/price-list";
 import { Reveal } from "@/components/site/section";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -36,9 +37,9 @@ export const Route = createFileRoute("/products")({
         content:
           "Browse our fire safety, PPE, industrial and general trading product range.",
       },
-      { property: "og:url", content: "/products" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/products" },
     ],
-    links: [{ rel: "canonical", href: "/products" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/products" }],
   }),
   component: ProductsPage,
 });
@@ -69,6 +70,8 @@ function ProductsPage() {
         description="Everything your facility needs — fire fighting equipment is our core business, alongside PPE, industrial & building materials, and general trading products."
         crumbs={[{ label: "Products" }]}
       />
+
+      <PriceList />
 
       <section className="section-y">
         <div className="container-x">

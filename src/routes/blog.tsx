@@ -47,9 +47,9 @@ export const Route = createFileRoute("/blog")({
         property: "og:description",
         content: "Guides and tips on fire safety, PPE and industrial supply.",
       },
-      { property: "og:url", content: "/blog" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/blog" },
     ],
-    links: [{ rel: "canonical", href: "/blog" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/blog" }],
   }),
   component: BlogPage,
 });

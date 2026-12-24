@@ -23,9 +23,9 @@ export const Route = createFileRoute("/faq")({
         property: "og:description",
         content: "Answers to the most common supply and product questions.",
       },
-      { property: "og:url", content: "/faq" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/faq" },
     ],
-    links: [{ rel: "canonical", href: "/faq" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/faq" }],
     scripts: [
       {
         type: "application/ld+json",

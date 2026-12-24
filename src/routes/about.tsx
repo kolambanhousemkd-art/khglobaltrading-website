@@ -30,9 +30,9 @@ export const Route = createFileRoute("/about")({
         content:
           "A UAE-based trading company committed to delivering quality products and dependable service.",
       },
-      { property: "og:url", content: "/about" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/about" },
     ],
-    links: [{ rel: "canonical", href: "/about" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/about" }],
   }),
   component: AboutPage,
 });

@@ -43,9 +43,9 @@ export const Route = createFileRoute("/certifications")({
         property: "og:description",
         content: "Our approach to certified, quality-focused product sourcing.",
       },
-      { property: "og:url", content: "/certifications" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/certifications" },
     ],
-    links: [{ rel: "canonical", href: "/certifications" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/certifications" }],
   }),
   component: CertificationsPage,
 });

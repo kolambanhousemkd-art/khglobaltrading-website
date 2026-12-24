@@ -33,9 +33,9 @@ export const Route = createFileRoute("/contact")({
         property: "og:description",
         content: "Get in touch with our UAE supply team.",
       },
-      { property: "og:url", content: "/contact" },
+      { property: "og:url", content: "https://www.khglobaltrading.com/contact" },
     ],
-    links: [{ rel: "canonical", href: "/contact" }],
+    links: [{ rel: "canonical", href: "https://www.khglobaltrading.com/contact" }],
   }),
   component: ContactPage,
 });
